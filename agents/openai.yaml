@@ -1,0 +1,4 @@
+interface:
+  display_name: "部门方案与工作总结"
+  short_description: "起草高校研发部门管理方案、实施办法、成果式月报和下期重点任务"
+  default_prompt: "使用 $department-writing 整理我的材料，按用途选择结构，区分已完成事项与拟议安排，列出待核信息。"
